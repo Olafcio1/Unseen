@@ -47,21 +47,37 @@ a[href].inline-flex.text-contrast {
     display: block;
     padding-inline: 0;
     text-align: center;
+    padding-top: 34px; /*37%;*/
 
     > svg {
         position: absolute;
-        top: 23%;
-        margin-left: 4px;
+        
+        /*
+          top: 23%;
+          margin-left: 4px;
+        */
+        
+        top: 50%;
+        translate: -50% -50%;
+        left: 50%;
+        margin-left: 0;
     }
 
     &::before {
         content: '';
         display: block;
-        height: 55px;
+        height: 17px; /*55px*/
+        
+        /* TODO horizontal align center bottom text */
     }
 }
 
-button.inline-flex.px-3\.5 {
+button:not(.\!rounded-full) {
+  border-radius:7px;
+  filter: hue-rotate(244deg)!important;
+}
+
+button.inline-flex.px-3\.5.\!rounded-full {
     border-radius: 5px!important;
     aspect-ratio: 1 / 1;
     width: 32px;
@@ -80,10 +96,13 @@ div[role="menu"] {
 }
 
 nav {
+    filter: hue-rotate(245deg);
+}
+
+nav.relative {
     background: #000!important;
     border: none!important;
     border-radius: 0!important;
-    filter: hue-rotate(245deg);
     width: 100%!important;
     padding-bottom: 5px!important;
     /* border-bottom: 1px solid #333!important; */
