@@ -72,7 +72,7 @@ a[href].inline-flex.text-contrast {
     }
 }
 
-button:not(.\!rounded-full) {
+button:not(.\!rounded-full, .bg-\[--_bg-color\,var\(--color-button-bg\)\], .\!rounded-xl) {
   border-radius:7px;
   filter: hue-rotate(244deg)!important;
 }
