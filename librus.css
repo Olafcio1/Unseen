@@ -1,0 +1,380 @@
+body {
+    background: #222!important;
+}
+
+#top-banner {
+    filter: grayscale(1) contrast(15);
+    /*filter: grayscale(1) sepia(1) hue-rotate(325deg) contrast(3) saturate(0.5);*/
+}
+
+#top-banner-container {
+    background: #333!important;
+    border-radius: 15px;
+    margin-block: 8px 0!important;
+}
+
+#header {
+  padding-bottom: 8px!important;
+  background: linear-gradient(180deg, #313131, #222)!important;
+}
+
+.container-background {
+    background: linear-gradient(45deg, #050505, #151515)!important;
+    border: 2px solid #2c2c2c!important;
+    box-shadow: 0 0 15px #0004!important;
+}
+
+.container h2.inside {
+    background-color: #2c2c2c!important;
+}
+
+#bottom-logo {
+    filter: invert(1) hue-rotate(36deg) grayscale(1) brightness(1.2);
+}
+
+.fold-start, .fold-end {
+    background: none!important;
+}
+
+.fold-link {
+    /* width: max-content; */
+    /* height: max-content; */
+    display: inline-block;
+    background: #444;
+    border-radius: 8px;
+    box-shadow: 0 0 15px #0003;
+    transition: all .25s ease-out;
+    
+    &:hover {
+        background: #5b5b5b;
+    }
+}
+
+:is(table.decorated, thead, tbody, tfoot, tr, td, th):not(.a):not(.b):not(.c) {
+    border-color: #5a5a5a!important;
+}
+
+table.decorated tr {
+    background: #444!important;
+}
+
+table.decorated td {
+    background: #444!important;
+}
+
+table.decorated th {
+    background: #444!important;
+    color: #7a7b7c!important;
+}
+
+table.decorated thead td {
+    background: #4a4a4a!important;
+    color: #989999!important;
+}
+
+[style*="background-color:#F7F8FA"] {
+    background-color: #555555!important;
+}
+
+[style*="background-color: #F7F8AA"] {
+    background-color: #844040!important;
+
+    > :is(.link, a) {
+        color: #572626!important;
+    }
+}
+
+[style*="background-color: #A0A0A0"] {
+    background-color: #404084!important;
+
+    > :is(.link, a) {
+        color: #262657!important;
+    }
+}
+
+[style*="background-color: #D2B48C"] {
+    background-color: #845440!important;
+
+    > :is(.link, a) {
+        color: #573726!important;
+    }
+}
+
+[style*="background-color: #AAF888"] {
+    background-color: #408440!important;
+
+    > :is(.link, a) {
+        color: #265726!important;
+    }
+}
+
+.box {
+    border-color: #5f5f5f!important;
+}
+
+table.decorated thead tr td.colspan span {
+    border-color: #666!important;
+    background-color: #5f5f5f;
+}
+
+.ui-tooltip {
+    background: #0004             !important;
+    backdrop-filter: blur(15px) sepia(1) hue-rotate(-35deg) contrast(.6)!important;
+    border-color: #0003           !important;
+    box-shadow: 0 0 15px #0003!important;
+    color: #000c!important;
+}
+
+select:not(.a):not(.c) {
+/*    background-color: #676767!important;
+    color: #8f8f8f!important;
+    border-color: #fff4!important;*/
+    
+    font-family: Inter, system-ui;
+    background: #0003;
+    border-color: #0003;
+    box-shadow: 0 0 3px #0002;
+    border-radius: 7px;
+}
+
+#page #header #main-navigation-container {
+    background: #555!important;
+}
+
+img[src*="absencji.jpg"] {
+    cursor: pointer;
+    filter: invert(1) hue-rotate(540deg) contrast(.7) saturate(2);
+}
+
+#main-menu ul.main-menu-list li a {
+    text-shadow: 0 0 15px #0003!important;
+}
+
+#main-menu ul.main-menu-list li:not(.no-access)>a:hover {
+    color: #d75656!important;
+}
+
+#user-section {
+    color: #777;
+}
+
+#page #header #top-banner-container #graphic-menu ul li a {
+    color: #fff9!important;
+
+    > .circle {
+        color: #333!important;
+    }
+}
+
+.welcome-page.student .container-background .content-box h1 {
+    font-size: 0!important;
+
+    &::before {
+      font-size: 26px;
+      content: 'Rozwiązanie Librus Synergia mówi rodzicom czy jesteś w szkole!';
+    }
+}
+
+.welcome-page.student .container-background:not(.a) {
+    background: url("/assets/img/welcomePage/student.png"), linear-gradient(45deg, rgb(5, 5, 5), rgb(21, 21, 21)) !important;
+    background-origin: content-box, border-box!important;
+}
+
+.welcome-page.student .container-background .content-box section.monitoring ul li:nth-child(3) {
+    font-size: 0!important;
+    width: auto!important;
+
+    &::before {
+      font-size: 11.4px;
+      content: 'Wiesz że nic nie robisz';
+    }
+}
+
+.welcome-page.student .container-background .content-box section.monitoring ul li:nth-child(1) {
+    font-size: 0!important;
+    height: 37px!important;
+
+    &::before {
+      font-size: 11.4px;
+      content: 'Rodzice wiedzą, że masz jedynkę z polskiego';
+    }
+}
+
+.welcome-page.student .container-background .content-box section.communication ul li:nth-child(3) {
+    font-size: 0!important;
+
+    &::before {
+      font-size: 11.4px;
+      content: 'Możesz wyzwać nauczycielkę w każdej chwili';
+    }
+}
+
+#page #header #main-navigation-container #main-navigation #main-menu ul.main-menu-list li ul:not(.a) {
+    background: #0008;
+    opacity: 1;
+    backdrop-filter: blur(15px);
+    translate: 0 1px;
+}
+
+#page #header #top-banner-container #graphic-menu ul li a .circle:not(.a):not(.b) {
+    color: #0000!important;
+
+    [href*="ogloszenia"] & {
+        --col1: #1fff1f;
+        --col2: #43ff4382;
+    }
+    
+    [href*="oceny"] & {
+        --col1: #ff1f1f;
+        --col2: #ff434382;
+    }
+    
+    [href*="przegladaj_nb"] & {
+        --col1: #af7f17;
+        --col2: #d3a34382;
+    }
+
+    [href*="wiadomosci"] & {
+        --col1: #ffff1f;
+        --col2: #ffff4382;
+    }
+
+    [href*="terminarz"] & {
+        --col1: #ff1fff;
+        --col2: #ff43ff82;
+    }
+
+    [href*="gateway"] & {
+        --col1: #3f3f3f;
+        --col2: #43434382;
+    }
+
+    [href*="moje_zada"] & {
+        --col1: #6f6f6f;
+        --col2: #63636382;
+    }
+
+    background: linear-gradient(45deg, #333, var(--col1)) text, linear-gradient(45deg, black, var(--col2));
+    font-size: 5em;
+    line-height: 61px;
+    padding-left: 1px;
+    text-shadow: 0 0 var(--col1), 0 0 var(--col1), 0 0 var(--col1), 0 0 var(--col1), 0 0 var(--col1), 0 0 var(--col1);
+    transition: filter .3s;
+    
+    &:hover {
+      filter: contrast(1.4);
+    }
+}
+
+.container-background:has(.myHomeworkTable)::before {
+    content: '';
+    background: url(https://raw.githubusercontent.com/Olafcio1/Unseen/master/librus_homeworks.png);
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    width: 428px;
+    height: 46px;
+    font-size: 1.2em;
+    margin-block: 7px 5px!important;
+    display: inline-block;
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Syne:wght@400..800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+body:not(.a) {
+    font-family: Syne, system-ui;
+    font-variant: lining-nums;
+}
+
+#footer::before {
+    content: 'Nieoficjalne rozszerzenia Librus                         github.com/Olafcio1/Unseen';
+    display: block;
+    white-space: pre-wrap;
+    word-wrap: break-word;
+    width: 330px;
+    overflow-wrap: anywhere;
+}
+
+:is(input[type=text], input[type=password], input[type=email], input[type=number], input[type=time].inputStyled):not(.a):not(.c) {
+    font-family: Inter, system-ui;
+    background: #0003;
+    border-color: #0003;
+    box-shadow: 0 0 3px #0002;
+    border-radius: 7px;
+}
+
+input#temat {
+    background: #000!important;
+}
+
+textarea:not(.a) {
+    background: #000;
+    border-color: #0003;
+    box-shadow: 0 0 3px #0002;
+    border-radius: 7px;
+}
+
+.warning-box:not(.a):not(.c) {
+    background: #fff1;
+    border-color: #fff2;
+    
+    .warning-title:not(.a) {
+        background: #fff2;
+        border-bottom-left-radius: 15px;
+        border-bottom-right-radius: 15px;
+    }
+}
+
+table.message-folders td:is(.tree-last-branch, .tree-next-branch, .tree-first-branch):FIRST-CHILD:not(.a) {
+    background: none;
+}
+
+.container-message-content {
+    background: #ffffff08!important;
+    border-color: #fff1!important;
+}
+
+.ui-button:not(.a):not(.c) {
+    background: #0004;
+    border-color: #fff1;
+    box-shadow: 0 0 15px #0002;
+}
+
+text[fill="#000000"] {
+    fill: #fff8!important;
+}
+
+.message-recipients-detail, .message-recipients-detail *:not(.a):not(.b):not(.c):not(.d):not(.e):not(.f) {
+    background: #1a1a1a;
+    border-color: #2a2a2a!important;
+}
+
+input[type="radio"], input[type="checkbox"] {
+    accent-color: red;
+}
+
+p a:not(.a):not(.c):not([href*="void("]) {
+    color: #ff1e1e;
+}
+
+.kalendarz-dzien [style*="background-color:"]:not(.a):not(.a):not(.a):not(.a):not(.a):not(.a) {
+    background: #0003!important;
+    
+    tr:has(&):not(:last-of-type) {
+      background: #0000!important;
+
+      & {
+        border-bottom: 4px solid #0000;
+        background: #404040!important;
+      }
+    }
+}
+
+select#language {
+  translate: 0 2px;
+}
+
+.plan-lekcji-info:not(.a):not(.c) {
+    background: linear-gradient(180deg, #c80101, #8b1a1a);
+}
